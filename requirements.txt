@@ -1,0 +1,17 @@
+# Web GUI
+streamlit
+
+# AI Transcription (GPU Optimized)
+faster-whisper
+
+# Audio Manipulation
+pydub
+
+# Core ML Framework (CUDA version)
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch
+torchvision
+torchaudio
+
+# Utilities
+numpy
