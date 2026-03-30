@@ -5,6 +5,10 @@ from faster_whisper import WhisperModel
 from pydub import AudioSegment
 from difflib import SequenceMatcher
 
+# To run it:
+# python -m streamlit run exterminator.py
+
+
 # 1. Similarity Logic (Handles stutters and retakes)
 def get_similarity(a, b):
     a_txt, b_txt = a.lower().strip(), b.lower().strip()
